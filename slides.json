@@ -5,92 +5,47 @@
         {
           "shape_type": "textbox",
           "position": {
-            "left": 48,
-            "top": 48,
-            "width": 426,
-            "height": 62
+            "left": 40,
+            "top": 32,
+            "width": 165,
+            "height": 20
           },
           "text_wrap": true,
           "paragraphs": [
             {
               "alignment": 1,
-              "line_height": 58.8,
-              "text": "Meet Our Team",
+              "line_height": 20,
+              "text": "Example Company Inc.",
               "font": {
-                "name": "\"Albert Sans\"",
-                "size": 56,
+                "name": "Montserrat",
+                "size": 14,
                 "font_weight": 600,
                 "italic": false,
-                "color": "111827"
+                "color": "1E4CD9"
               }
             }
           ]
         },
         {
-          "shape_type": "picture",
-          "position": {
-            "left": 506,
-            "top": 48,
-            "width": 226,
-            "height": 180
-          },
-          "clip": false,
-          "invert": false,
-          "picture": {
-            "is_network": true,
-            "path": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80"
-          }
-        },
-        {
-          "shape_type": "picture",
-          "position": {
-            "left": 772,
-            "top": 48,
-            "width": 226,
-            "height": 180
-          },
-          "clip": false,
-          "invert": false,
-          "picture": {
-            "is_network": true,
-            "path": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=800&q=80"
-          }
-        },
-        {
-          "shape_type": "picture",
-          "position": {
-            "left": 1038,
-            "top": 48,
-            "width": 226,
-            "height": 180
-          },
-          "clip": false,
-          "invert": false,
-          "picture": {
-            "is_network": true,
-            "path": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80"
-          }
-        },
-        {
           "shape_type": "textbox",
           "position": {
-            "left": 48,
-            "top": 139,
-            "width": 300,
-            "height": 144
+            "left": 1156,
+            "top": 32,
+            "width": 84,
+            "height": 20
           },
           "text_wrap": true,
           "paragraphs": [
             {
               "alignment": 1,
-              "line_height": 28.8,
-              "text": "Our team brings together experienced professionals who combine creativity technical expertise and strategic thinking to deliver meaningful results across every project.",
+              "line_height": 20,
+              "text": "March 2026",
               "font": {
-                "name": "\"Albert Sans\"",
-                "size": 16,
-                "font_weight": 400,
+                "name": "Montserrat",
+                "size": 14,
+                "font_weight": 600,
                 "italic": false,
-                "color": "6B7280"
+                "color": "1E4CD9"
               }
             }
           ]
@@ -99,13 +54,115 @@
           "shape_type": "autoshape",
           "type": 1,
           "position": {
-            "left": 506,
-            "top": 227,
-            "width": 226,
-            "height": 213
+            "left": 704,
+            "top": 122,
+            "width": 240,
+            "height": 222
           },
           "fill": {
-            "color": "BFF4FF",
+            "color": "2563EB",
+            "opacity": 1
+          },
+          "text_wrap": false
+        },
+        {
+          "shape_type": "picture",
+          "position": {
+            "left": 976,
+            "top": 122,
+            "width": 240,
+            "height": 178
+          },
+          "clip": false,
+          "invert": false,
+          "picture": {
+            "is_network": true,
+            "path": "https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=600&q=80"
+          }
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 724,
+            "top": 145,
+            "width": 200,
+            "height": 28
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 2,
+              "line_height": 28,
+              "text": "Internet of Things",
+              "font": {
+                "name": "Montserrat",
+                "size": 20,
+                "font_weight": 600,
+                "italic": false,
+                "color": "FFFFFF"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 64,
+            "top": 178,
+            "width": 472,
+            "height": 150
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 75,
+              "text": "Product Overview",
+              "font": {
+                "name": "Montserrat",
+                "size": 60,
+                "font_weight": 700,
+                "italic": false,
+                "color": "2563EB"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 724,
+            "top": 185,
+            "width": 200,
+            "height": 137
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 2,
+              "line_height": 22.75,
+              "text": "Our connected device solutions enable seamless data exchange intelligent monitoring and smarter decision making for modern enterprises.",
+              "font": {
+                "name": "Montserrat",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "FFFFFF"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "autoshape",
+          "type": 1,
+          "position": {
+            "left": 976,
+            "top": 300,
+            "width": 240,
+            "height": 222
+          },
+          "fill": {
+            "color": "2563EB",
             "opacity": 1
           },
           "text_wrap": false
@@ -113,23 +170,86 @@
         {
           "shape_type": "textbox",
           "position": {
-            "left": 530,
-            "top": 251,
-            "width": 178,
-            "height": 30
+            "left": 996,
+            "top": 320,
+            "width": 200,
+            "height": 56
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 2,
+              "line_height": 28,
+              "text": "Smart Home Platform",
+              "font": {
+                "name": "Montserrat",
+                "size": 20,
+                "font_weight": 600,
+                "italic": false,
+                "color": "FFFFFF"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 64,
+            "top": 360,
+            "width": 472,
+            "height": 117
           },
           "text_wrap": true,
           "paragraphs": [
             {
               "alignment": 1,
-              "line_height": 30,
-              "text": "Sarah Johnson",
+              "line_height": 29.25,
+              "text": "This overview highlights our core products and services designed to address real world challenges through reliable technology thoughtful design and measurable impact across industries.",
               "font": {
-                "name": "\"Albert Sans\"",
-                "size": 20,
-                "font_weight": 600,
+                "name": "Montserrat",
+                "size": 18,
+                "font_weight": 400,
                 "italic": false,
-                "color": "111827"
+                "color": "2563EB"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "picture",
+          "position": {
+            "left": 704,
+            "top": 344,
+            "width": 240,
+            "height": 178
+          },
+          "clip": false,
+          "invert": false,
+          "picture": {
+            "is_network": true,
+            "path": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=600&q=80"
+          }
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 996,
+            "top": 388,
+            "width": 200,
+            "height": 114
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 2,
+              "line_height": 22.75,
+              "text": "An integrated platform that connects devices systems and users to create secure efficient and intelligent living environments.",
+              "font": {
+                "name": "Montserrat",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "FFFFFF"
               }
             }
           ]
@@ -138,191 +258,16 @@
           "shape_type": "autoshape",
           "type": 1,
           "position": {
-            "left": 772,
-            "top": 227,
-            "width": 226,
-            "height": 213
+            "left": 0,
+            "top": 716,
+            "width": 1280,
+            "height": 4
           },
           "fill": {
-            "color": "BFF4FF",
+            "color": "2563EB",
             "opacity": 1
           },
           "text_wrap": false
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 796,
-            "top": 251,
-            "width": 178,
-            "height": 30
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 30,
-              "text": "Michael Chen",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 20,
-                "font_weight": 600,
-                "italic": false,
-                "color": "111827"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "autoshape",
-          "type": 1,
-          "position": {
-            "left": 1038,
-            "top": 227,
-            "width": 226,
-            "height": 189
-          },
-          "fill": {
-            "color": "BFF4FF",
-            "opacity": 1
-          },
-          "text_wrap": false
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 1062,
-            "top": 251,
-            "width": 178,
-            "height": 30
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 30,
-              "text": "Emily Rodriguez",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 20,
-                "font_weight": 600,
-                "italic": false,
-                "color": "111827"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 530,
-            "top": 293,
-            "width": 178,
-            "height": 119
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 23.8,
-              "text": "Senior leader with extensive experience in strategy execution and cross functional team management.",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 14,
-                "font_weight": 400,
-                "italic": false,
-                "color": "6B7280"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 796,
-            "top": 293,
-            "width": 178,
-            "height": 119
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 23.8,
-              "text": "Technology specialist focused on scalable systems modern architecture and long term platform reliability.",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 14,
-                "font_weight": 400,
-                "italic": false,
-                "color": "6B7280"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 1062,
-            "top": 293,
-            "width": 178,
-            "height": 95
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 23.8,
-              "text": "Client focused professional driving partnerships growth initiatives and customer success programs.",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 14,
-                "font_weight": 400,
-                "italic": false,
-                "color": "6B7280"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "textbox",
-          "position": {
-            "left": 48,
-            "top": 667,
-            "width": 178,
-            "height": 21
-          },
-          "text_wrap": true,
-          "paragraphs": [
-            {
-              "alignment": 1,
-              "line_height": 21,
-              "text": "www.examplecompany.com",
-              "font": {
-                "name": "\"Albert Sans\"",
-                "size": 14,
-                "font_weight": 400,
-                "italic": false,
-                "color": "6B7280"
-              }
-            }
-          ]
-        },
-        {
-          "shape_type": "autoshape",
-          "type": 1,
-          "position": {
-            "left": 1217,
-            "top": 653,
-            "width": 45,
-            "height": 45
-          },
-          "fill": {
-            "color": "111827",
-            "opacity": 1
-          },
-          "text_wrap": false,
-          "rotation": 45
         }
       ],
       "note": null,

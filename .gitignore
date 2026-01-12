@@ -1,3 +1,5 @@
 screens/
 output.pptx
 .test/
+__pycache__/
+slides.json

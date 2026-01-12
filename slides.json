@@ -1,0 +1,335 @@
+{
+  "slides": [
+    {
+      "shapes": [
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 48,
+            "top": 48,
+            "width": 426,
+            "height": 62
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 58.8,
+              "text": "Meet Our Team",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 56,
+                "font_weight": 600,
+                "italic": false,
+                "color": "111827"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "picture",
+          "position": {
+            "left": 506,
+            "top": 48,
+            "width": 226,
+            "height": 180
+          },
+          "clip": false,
+          "invert": false,
+          "picture": {
+            "is_network": true,
+            "path": "https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80"
+          }
+        },
+        {
+          "shape_type": "picture",
+          "position": {
+            "left": 772,
+            "top": 48,
+            "width": 226,
+            "height": 180
+          },
+          "clip": false,
+          "invert": false,
+          "picture": {
+            "is_network": true,
+            "path": "https://images.unsplash.com/photo-1527980965255-d3b416303d12?auto=format&fit=crop&w=800&q=80"
+          }
+        },
+        {
+          "shape_type": "picture",
+          "position": {
+            "left": 1038,
+            "top": 48,
+            "width": 226,
+            "height": 180
+          },
+          "clip": false,
+          "invert": false,
+          "picture": {
+            "is_network": true,
+            "path": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=80"
+          }
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 48,
+            "top": 139,
+            "width": 300,
+            "height": 144
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 28.8,
+              "text": "Our team brings together experienced professionals who combine creativity technical expertise and strategic thinking to deliver meaningful results across every project.",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 16,
+                "font_weight": 400,
+                "italic": false,
+                "color": "6B7280"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "autoshape",
+          "type": 1,
+          "position": {
+            "left": 506,
+            "top": 227,
+            "width": 226,
+            "height": 213
+          },
+          "fill": {
+            "color": "BFF4FF",
+            "opacity": 1
+          },
+          "text_wrap": false
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 530,
+            "top": 251,
+            "width": 178,
+            "height": 30
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 30,
+              "text": "Sarah Johnson",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 20,
+                "font_weight": 600,
+                "italic": false,
+                "color": "111827"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "autoshape",
+          "type": 1,
+          "position": {
+            "left": 772,
+            "top": 227,
+            "width": 226,
+            "height": 213
+          },
+          "fill": {
+            "color": "BFF4FF",
+            "opacity": 1
+          },
+          "text_wrap": false
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 796,
+            "top": 251,
+            "width": 178,
+            "height": 30
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 30,
+              "text": "Michael Chen",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 20,
+                "font_weight": 600,
+                "italic": false,
+                "color": "111827"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "autoshape",
+          "type": 1,
+          "position": {
+            "left": 1038,
+            "top": 227,
+            "width": 226,
+            "height": 189
+          },
+          "fill": {
+            "color": "BFF4FF",
+            "opacity": 1
+          },
+          "text_wrap": false
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 1062,
+            "top": 251,
+            "width": 178,
+            "height": 30
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 30,
+              "text": "Emily Rodriguez",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 20,
+                "font_weight": 600,
+                "italic": false,
+                "color": "111827"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 530,
+            "top": 293,
+            "width": 178,
+            "height": 119
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 23.8,
+              "text": "Senior leader with extensive experience in strategy execution and cross functional team management.",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "6B7280"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 796,
+            "top": 293,
+            "width": 178,
+            "height": 119
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 23.8,
+              "text": "Technology specialist focused on scalable systems modern architecture and long term platform reliability.",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "6B7280"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 1062,
+            "top": 293,
+            "width": 178,
+            "height": 95
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 23.8,
+              "text": "Client focused professional driving partnerships growth initiatives and customer success programs.",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "6B7280"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "textbox",
+          "position": {
+            "left": 48,
+            "top": 667,
+            "width": 178,
+            "height": 21
+          },
+          "text_wrap": true,
+          "paragraphs": [
+            {
+              "alignment": 1,
+              "line_height": 21,
+              "text": "www.examplecompany.com",
+              "font": {
+                "name": "\"Albert Sans\"",
+                "size": 14,
+                "font_weight": 400,
+                "italic": false,
+                "color": "6B7280"
+              }
+            }
+          ]
+        },
+        {
+          "shape_type": "autoshape",
+          "type": 1,
+          "position": {
+            "left": 1217,
+            "top": 653,
+            "width": 45,
+            "height": 45
+          },
+          "fill": {
+            "color": "111827",
+            "opacity": 1
+          },
+          "text_wrap": false,
+          "rotation": 45
+        }
+      ],
+      "note": null,
+      "background": {
+        "color": "FFFFFF",
+        "opacity": 1
+      }
+    }
+  ]
+}

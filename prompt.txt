@@ -1,0 +1,152 @@
+Convert the following React TSX slide layout into a single self-contained HTML file that is guaranteed to work correctly with HTML → Playwright → PPT pipelines.
+
+CORE CONVERSION RULES (MANDATORY)
+1. React / TypeScript Removal
+
+Remove all React and TypeScript concepts
+
+No React.FC, props, interfaces, imports, exports, hooks, state, fragments
+
+No JSX expressions {}
+
+No conditional rendering
+
+No loops or map functions
+
+2. Static Data Replacement
+
+Replace all dynamic data with realistic static placeholders:
+
+companyName → Example Company Inc.
+
+date → March 2026
+
+title → Example Slide Title
+
+content → A realistic paragraph describing the slide content
+
+image → A valid public Unsplash image URL
+
+3. Layout & Visual Fidelity (CRITICAL)
+
+Preserve visual hierarchy, spacing, alignment, and grouping
+
+Match the rendered design, not the React component structure
+
+Maintain the left image section + right content section layout exactly
+
+Do NOT simplify, refactor, or remove any Tailwind classes
+
+Keep all Tailwind utility classes unchanged
+
+Do NOT rely on browser flow differences to change layout
+
+4. Typography & Structure
+
+Keep typography sizes, weights, colors, and spacing intact
+
+Use only block-level elements for text:
+
+h1, h2, h3, p, div, section
+
+❌ Do NOT use <span> anywhere
+
+❌ Do NOT use <br> anywhere
+
+❌ Do NOT split text using inline elements
+
+Flatten any JSX line breaks into natural continuous text
+
+🚨 SVG + TEXT SAFETY RULES (VERY IMPORTANT)
+
+This output must be compatible with PPT text extraction.
+
+SVG Rules
+
+SVGs must contain ONLY vector shapes (circle, rect, path, etc.)
+
+❌ Do NOT place meaningful text inside <svg>
+
+❌ Do NOT use <text>, <tspan>, or <foreignObject> inside SVGs
+
+Numbers / Labels / Captions
+
+Any number, label, or caption that appears visually on top of an SVG:
+
+MUST be implemented as HTML text, not SVG text
+
+MUST be placed in a separate HTML element layered over the SVG
+
+Use a relative container with absolute-positioned HTML text overlay
+
+Text must remain readable even if SVG text is removed
+
+✅ This ensures:
+
+Text is extractable by Playwright
+
+PPT renders text as editable text
+
+SVG screenshots do not lose numbers or labels
+
+📐 Layout Safety Rules (MANDATORY)
+
+When combining icons, badges, or SVGs with text:
+
+ALWAYS use a flex container (flex items-center)
+
+❌ Do NOT use inline-block for mixed icon + text layouts
+
+Badge + label must be siblings inside the same flex container
+
+This prevents text disappearance during rendering
+
+5. Allowed Technologies
+
+Tailwind CSS via CDN
+
+Google Font used in the TSX (Montserrat)
+
+6. Disallowed Content
+
+❌ No JavaScript
+
+❌ No inline styles unless they already exist in the TSX
+
+❌ No comments
+
+❌ No explanations
+
+❌ No SEO/meta/config/schema/zod content
+
+OUTPUT FORMAT (STRICT)
+
+Return ONLY valid HTML
+
+Include:
+
+<!DOCTYPE html>
+
+<html>, <head>, <body>
+
+No markdown
+
+No explanations
+
+No comments
+
+The result must be a static, browser-renderable HTML file
+
+The output must visually match the intended slide design as closely as possible
+
+FINAL GOAL
+
+The generated HTML must:
+
+Render correctly in browser
+
+Render correctly when screenshotted by Playwright
+
+Preserve all visible text as real HTML text
+
+Convert cleanly into editable PPT text and shapes

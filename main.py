@@ -503,7 +503,7 @@ async def build_output(slides_raw: List[SlideAttributesResult], browser):
 # =========================================================
 
 async def main():
-    html_file = "home.html"
+    html_file = "cricket.html"
 
     async with async_playwright() as p:
         browser = await p.chromium.launch(headless=True)
